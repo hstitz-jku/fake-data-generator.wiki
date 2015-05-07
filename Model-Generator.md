@@ -59,7 +59,7 @@ Method updateReachable: Updates the set of nodes that can be reached by this one
 
 # Class IModelBehavior
 
-IModelBehavior is the ModelBehavior plugin interface; please see documentation on its own page. This class, as written, does nothing and must be extended; all methods raise NotImplemented.
+IModelBehavior is the [[Model Behavior]] plugin interface; please see documentation on its own page. This class, as written, does nothing and must be extended; all methods raise NotImplemented.
 
 ## Things not in classes
 
