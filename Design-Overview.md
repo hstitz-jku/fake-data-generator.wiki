@@ -22,9 +22,9 @@ The following features are intended for the software:
 
 The following chunks are probably going to wind up in separate Python files and can be developed semi-separately:
 
-* [[Model Generator|ModelGenerator]], which is based on this weird [[Spiral Point  Distribution|SpiralPointDistribution]] algorithm
-* [[Plugin Engine|PluginEngine]] to import modules specially designed as Stuff The Model Can Do
-* [[Default Stuff|DefaultStuff]] The Model Can Do
-* [[Entry Point|EntryPoint]], which also processes the command line and saves output, as a thin script around data generation APIs
-* [[Model Save Load|ModelSaveLoad]]
-* Future work: [[ModelSpecReader|ModelSpecReader]]
+* [[Model Generator]], which is based on this weird [[Spiral Point Distribution]] algorithm
+* [[Plugin Engine]] to import modules specially designed as Stuff The Model Can Do
+* [[Default Stuff]] The Model Can Do
+* [[Entry Point]], which also processes the command line and saves output, as a thin script around data generation APIs
+* [[Model SaveLoad]]
+* Future work: [[Model SpecReader]]
