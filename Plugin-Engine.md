@@ -4,7 +4,7 @@ This component takes a list of Python scripts to load and search for valid relat
 
 ## What's a plugin?
 
-A plugin is, in this context, a Python file that is safe for import and provides, when imported, one or more identifiable relation operator functions or function-like objects at the top level of the module. These functions are then taken as candidates to randomly insert as operations performed by the model from the ModelGenerator when deriving data from other data, or when generating data from nothing.
+A plugin is, in this context, a Python file that is safe for import and provides, when imported, one or more identifiable relation operator functions or function-like objects at the top level of the module. These functions are then taken as candidates to randomly insert as operations performed by the model from the [[Model Generator]] when deriving data from other data, or when generating data from nothing.
 
 ## Why bother?
 
